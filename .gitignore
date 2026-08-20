@@ -1,11 +1,21 @@
-```
-# Compiled Python files
-__pycache__/
-*.pyc
-
-# Environment variables
 .env
-
-# Logs
-*.log
-```
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
