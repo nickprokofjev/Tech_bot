@@ -3,5 +3,3 @@ requests
 beautifulsoup4
 lxml
 python-dotenv
-fake-useragent
-cachetools
