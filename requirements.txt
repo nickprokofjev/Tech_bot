@@ -1,0 +1,7 @@
+python-telegram-bot==21.11
+requests
+beautifulsoup4
+lxml
+python-dotenv
+fake-useragent
+cachetools
